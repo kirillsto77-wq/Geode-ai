@@ -8,5 +8,6 @@
   "id": "antigravity.ai_level_loader",
   "name": "AI Level Loader",
   "version": "v1.0.0",
-  "developer": "Developer"
+  "developer": "Developer",
+  "description": "Load and preview AI-generated Geometry Dash levels from JSON."
 }
